@@ -1,0 +1,55 @@
+.body{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Roboto", sans-serif;
+
+}
+
+.profile {
+    background-color: antiquewhite;
+    padding: 50px;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    box-shadow: 0 8px 20 px black;
+    gap: 20px;
+}
+
+.image {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    border: 2px solid rgb(118, 113, 113);
+
+}
+
+.Name {
+    font-size: large;
+    color: rgb(7, 6, 3);
+}
+
+.role, .desc{
+    color: rgb(32, 28, 20);
+    margin: 10px 0;
+    font-size: 25px;
+}
+
+.links {
+    margin-top: 20px;
+}
+
+.links a {
+    display: inline-block;
+    margin-right: 10px;
+    text-decoration: none;
+    color: rgb(65, 29, 96);
+    background: rgb(115, 115, 159);
+    padding: 10px 15px;
+    border-radius: 15px;
+}
+ .h2 {
+    font-size: larger;
+    font-family: "Roboto", sans-serif;
+
+ }
